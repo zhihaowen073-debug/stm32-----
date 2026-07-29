@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/d/学习/单片机/贪吃蛇/程序/main.c\" \"/d/学习/单片机/贪吃蛇/stm32版本/User/main_51.c\")",
+      "Bash(cp \"/d/学习/单片机/贪吃蛇/程序/LCD12864.c\" \"/d/学习/单片机/贪吃蛇/stm32版本/User/LCD12864.c\")",
+      "Bash(cp \"/d/学习/单片机/贪吃蛇/程序/LCD12864.h\" \"/d/学习/单片机/贪吃蛇/stm32版本/User/LCD12864.h\")",
+      "Bash(cd /d/学习/单片机/贪吃蛇/程序 && ls -la)",
+      "Read(//d/学习/单片机/贪吃蛇/**)",
+      "Bash(cmd //c \"dir D:\\\\学习\\\\单片机\\\\贪吃蛇\\\\程序\")",
+      "Bash(cmd //c type \"D:\\\\学习\\\\单片机\\\\贪吃蛇\\\\程序\\\\main.c\")",
+      "Bash(cmd //c \"dir /b /a:d D:\\\\\")",
+      "Bash(ls -la ..)",
+      "Read(//c/Users/温志豪/AppData/Local/Arm/Packs/Keil/**)",
+      "Read(//c//**)",
+      "Bash(find /d -name \"STM32F10x_64.FLM\")",
+      "Bash(ls -d /c/Keil*/ARM/Flash)",
+      "Bash(ls /c/Keil*/ARM/Flash/STM32F10x_6*)"
+    ]
+  }
+}
